@@ -30,35 +30,35 @@ Sunday                   483 commits         ████░░░░░░░�
 🕑︎ Time Zone: Asia/Taipei
 
 💬 Programming Languages: 
-C++                      2 hrs 5 mins        ████████░░░░░░░░░░░░░░░░░   31.09 % 
-Other                    1 hr 50 mins        ███████░░░░░░░░░░░░░░░░░░   27.40 % 
+C++                      2 hrs 5 mins        ████████░░░░░░░░░░░░░░░░░   31.10 % 
+Other                    1 hr 50 mins        ███████░░░░░░░░░░░░░░░░░░   27.38 % 
 Markdown                 1 hr 15 mins        █████░░░░░░░░░░░░░░░░░░░░   18.76 % 
 Bash                     57 mins             ████░░░░░░░░░░░░░░░░░░░░░   14.27 % 
 Python                   19 mins             █░░░░░░░░░░░░░░░░░░░░░░░░   04.80 % 
 
 🔥 Editors: 
-VS Code                  3 hrs 15 mins       ████████████░░░░░░░░░░░░░   48.40 % 
-Opencode Cli             1 hr 37 mins        ██████░░░░░░░░░░░░░░░░░░░   24.08 % 
-Claude Code              1 hr 19 mins        █████░░░░░░░░░░░░░░░░░░░░   19.52 % 
+VS Code                  3 hrs 15 mins       ████████████░░░░░░░░░░░░░   48.42 % 
+Opencode Cli             1 hr 37 mins        ██████░░░░░░░░░░░░░░░░░░░   24.09 % 
+Claude Code              1 hr 19 mins        █████░░░░░░░░░░░░░░░░░░░░   19.53 % 
 OpenCode                 28 mins             ██░░░░░░░░░░░░░░░░░░░░░░░   07.16 % 
-Bot                      3 mins              ░░░░░░░░░░░░░░░░░░░░░░░░░   00.83 % 
+Bot                      3 mins              ░░░░░░░░░░░░░░░░░░░░░░░░░   00.80 % 
 
 🐱‍💻 Projects: 
-litert-mcu-examples      2 hrs 23 mins       █████████░░░░░░░░░░░░░░░░   35.45 % 
-kws-test-new             1 hr 48 mins        ███████░░░░░░░░░░░░░░░░░░   26.75 % 
+litert-mcu-examples      2 hrs 23 mins       █████████░░░░░░░░░░░░░░░░   35.46 % 
+kws-test-new             1 hr 48 mins        ███████░░░░░░░░░░░░░░░░░░   26.76 % 
 fsfm-private             1 hr 6 mins         ████░░░░░░░░░░░░░░░░░░░░░   16.34 % 
 experiments              38 mins             ██░░░░░░░░░░░░░░░░░░░░░░░   09.46 % 
-Expr2Brinafuck2026Autumn 37 mins             ██░░░░░░░░░░░░░░░░░░░░░░░   09.35 % 
+Expr2Brinafuck2026Autumn 37 mins             ██░░░░░░░░░░░░░░░░░░░░░░░   09.32 % 
 
 💻 Operating System: 
-Linux                    5 hrs 17 mins       ████████████████████░░░░░   78.54 % 
-Mac                      1 hr 26 mins        █████░░░░░░░░░░░░░░░░░░░░   21.46 % 
+Linux                    5 hrs 17 mins       ████████████████████░░░░░   78.56 % 
+Mac                      1 hr 26 mins        █████░░░░░░░░░░░░░░░░░░░░   21.44 % 
 ```
 
 🤖 **AI Coding This Week** 
 
 ```text
-⏱ AI Coding Time: 6 hrs 13 mins (92.25%)
+⏱ AI Coding Time: 6 hrs 13 mins (92.24%)
 
 ✍️ 2,133 lines written by AI, 1 lines written by hand (99.95% AI-written)
 
@@ -66,7 +66,7 @@ Mac                      1 hr 26 mins        █████░░░░░░�
 
 💵 $18.92 Estimated AI Cost This Week
 
-🧠 21 AI Sessions, 30 AI Prompts
+🧠 19 AI Sessions, 30 AI Prompts
 
 GPT                      1,345 lines         ███████████████░░░░░░░░░░   61.25 % 
 Opus                     851 lines           ██████████░░░░░░░░░░░░░░░   38.75 % 
@@ -74,7 +74,7 @@ Opus                     851 lines           ██████████░�
 🔎 AI Coding Insights:
 🤖 AI-Driven — 99.95% of written lines came from AI
 📄 Detailed Prompter — average 823 characters per prompt
-🎯 One-Shot Prompter — average 1 prompts per session
+🔁 Iterative Prompter — average 2 prompts per session
 🚀 High AI Trust — 0.18% of changed lines were hand-edited
 ```
 
@@ -91,7 +91,7 @@ Vue                      1 repo              ░░░░░░░░░░░�
 
 
 
- Last Updated on 31/10/2026 03:43:43 UTC
+ Last Updated on 01/11/2026 03:48:52 UTC
 <!--END_SECTION:waka-->
 
 
