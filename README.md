@@ -5,6 +5,10 @@
 <a href="https://git.io/typing-svg"><img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=20&pause=1000&color=70A5FD&center=true&vCenter=true&width=600&lines=NTHU+Computer+Science+%F0%9F%8E%93;High+Performance+Computing+%F0%9F%96%A5%EF%B8%8F;Student+Cluster+Competition+Player+%F0%9F%8F%86;Competitive+Programmer+%E2%80%A2+ICPC+%E2%9A%94%EF%B8%8F;Community+Builder+%E2%80%A2+CISC+%2F+IONCamp+%F0%9F%8C%B1" alt="Typing SVG" /></a>
 
 <p>
+  <b>🌐 語言 / Language：</b> 繁體中文 ｜ <a href="./README.en.md">English</a>
+</p>
+
+<p>
   <a href="https://koyingtw.github.io/"><img src="https://img.shields.io/badge/Blog-koyingtw.github.io-70a5fd?style=for-the-badge&logo=hexo&logoColor=white" alt="Blog" /></a>
   <a href="https://www.facebook.com/profile.php?id=100015800760577"><img src="https://img.shields.io/badge/Facebook-1877F2?style=for-the-badge&logo=facebook&logoColor=white" alt="Facebook" /></a>
   <a href="https://www.instagram.com/cisc._.koying/"><img src="https://img.shields.io/badge/Instagram-E4405F?style=for-the-badge&logo=instagram&logoColor=white" alt="Instagram" /></a>
