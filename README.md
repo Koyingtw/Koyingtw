@@ -232,7 +232,7 @@ Vue                      1 repo              ░░░░░░░░░░░�
 
 ## 📫 Contact
 
-- 💬 Discord：`Koying#1134`
+- 💬 Discord：`Koying`
 - 📘 [Facebook](https://www.facebook.com/profile.php?id=100015800760577)
 - 📸 [Instagram](https://www.instagram.com/cisc._.koying/)
 - ✍️ [Blog](https://koyingtw.github.io/)
